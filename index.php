@@ -259,4 +259,5 @@ $total_posts = $functions->countItems('posts', "status = 'published'");
         });
     </script>
 </body>
+
 </html>
